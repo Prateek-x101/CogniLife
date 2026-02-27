@@ -1,4 +1,4 @@
-CogniLife is a journaling application that leverages Gemini 1.5 Flash to transform unstructured text into structured habit data.
+CogniLife is a journaling application that leverages Gemini 2.5 Flash to transform unstructured text into structured habit data.
 
 Core Architecture
 
